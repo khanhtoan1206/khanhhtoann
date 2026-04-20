@@ -1,0 +1,23 @@
+{
+  "name": "kt-shop-backend",
+  "version": "1.0.0",
+  "description": "Hệ thống quản lý đơn hàng KT-SHOP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Dang Khanh Toan",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "nodemailer": "^6.10.1",
+    "path": "^0.12.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "type": "commonjs"
+}
